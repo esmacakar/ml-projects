@@ -8,9 +8,6 @@ Management Information Systems student at Istanbul Gelişim University, focusing
 |---|---|---|
 | [Adult Income: Prediction and Fairness Analysis](adult-income-fairness/) | Income classification and gender fairness | Leakage-safe preprocessing, logistic regression, random forest, demographic parity, equal opportunity, proxy-variable analysis |
 
-## Current research
-
-TÜBİTAK 2209-A undergraduate research project (with my advisor): position bias ("lost in the middle") and model uncertainty in Turkish long-context large language models.
 
 ## Tools
 
